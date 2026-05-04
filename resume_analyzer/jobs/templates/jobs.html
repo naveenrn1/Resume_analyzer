@@ -1,0 +1,8 @@
+<h2>
+    Job Recommendations
+</h2>
+
+{% for job in jobs %}
+<p>{{ job.title }}-{{ job.skills_required}}</p>
+
+{% endfor %}
